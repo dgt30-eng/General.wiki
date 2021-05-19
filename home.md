@@ -34,12 +34,12 @@ version 1 we will get the following URL:
 
 > {baseUrl}/v1/token
 
-- If the authentication is valid, a response is obtained with the date and time when it was generated, when it expires and the token itself. 
+- If the authentication is valid, a response is obtained with the date and time in UTC format when it was generated, when it expires and the token itself. 
   
   ```json
   {
-      "issuedAt": "2021-04-01T09:09:16.284",
-      "expiration": "2021-04-02T09:09:16.284",
+      "issuedAt": "2021-04-01T09:09:16.284Z",
+      "expiration": "2021-04-02T09:09:16.284Z",
       "token": "Bearer eyJhbGciOiJIUzUxMiJ9.e......."
   }
   ```
