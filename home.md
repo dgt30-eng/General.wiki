@@ -101,6 +101,7 @@ These errors will have three main categories:
   | 9    | Required request body is missing                                    |
   | 10   | Event is marked as expired by timestamp                             |
   | 11   | Missing request header                                              |
+  | 12   | Access denied role                                                  |
 
 In the case of getting an error *3 - Missing required property*, the response obtained will have a value in the message that will indicate the missing fields to send:
 
@@ -118,7 +119,7 @@ In the case of getting an error *3 - Missing required property*, the response ob
   
   | Code | Message        |
   | ---- | -------------- |
-  | 12   | Internal error |
+  | 13   | Internal error |
 
 ## Swagger
 
