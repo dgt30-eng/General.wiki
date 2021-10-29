@@ -102,6 +102,10 @@ These errors will have three main categories:
   | 10   | Event is marked as expired by timestamp                             |
   | 11   | Missing request header                                              |
   | 12   | Access denied role                                                  |
+  | 13   | There is an error in one or more elements                           |
+  | 14   | The actionId must be unique. This one has been already used         |
+  | 15   | The event type is 3. However, event has not been started            |
+  | 16   | The event has already been marked as finished                       |
 
 In the case of getting an error *3 - Missing required property*, the response obtained will have a value in the message that will indicate the missing fields to send:
 
@@ -119,7 +123,7 @@ In the case of getting an error *3 - Missing required property*, the response ob
   
   | Code | Message        |
   | ---- | -------------- |
-  | 13   | Internal error |
+  | 17   | Internal error |
 
 ## Swagger
 
