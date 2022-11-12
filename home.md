@@ -26,6 +26,7 @@ version 1 we will get the following URL:
 
 ## Authentication
 
+- To identify clients, the platform uses a system based on X509 Digital Certificates. This must be requested via email support@cmobility30.es. A form will be sent from the platform to fill in the identification of the owner of the certificate as well as the IP addresses from which the client will connect to the platform. For security, access from them will only be allowed using the certificate granted in each connection.
 - As a previous step to obtaining the token, you must have the security 
   
   certificate and that **the IP is on the allowed list**.
