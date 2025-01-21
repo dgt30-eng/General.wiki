@@ -63,6 +63,23 @@ version 1 we will get the following URL:
   
   <img title="" src="https://i.loli.net/2021/03/24/N759fRtgE2PWn8h.png" alt="2021-03-24-13-21-32-image.png" data-align="center">
 
+## Digital Certificates
+
+The certificates generated are automatically sent by DGT3.0 platform to the email address indicated in the form, via two emails: one contains a .zip file with the certificates and the other contains the passphrase (password) to unzip the package and to be used with the .pfx certificate (in case of using this type of certificate).
+
+In case you don't receive these emails, you should:
+
+- Check your email's Spam folder
+- Have your IT team check if your email server has blocked the reception of these emails. This can happen because it's an email generated and sent automatically by the platform, which includes the digital certificates as attachments, which sometimes is considered a dangerous reception. In such a case, the appropiate exceptions should be included to receive all emails from soporte@cmobility30.es
+
+**Certificate Renewal Automation**
+
+The certificates provided by the DGT3.0 platform are valid for one year.
+- Two months before their expiration, you will receive an automatic email notifying you of the upcoming date
+- One month before this date, you will receive an automatic email with the renewed certificates
+
+It's important that you check the reception of these emails and, if necessary, make the appropiate changes to receive them, as they are designed to help keep the certificates always valid and prevent them from expiring due for forgetting this date.
+
 ## MQTT
 
 The information related to the MQTT broker is available [here](https://github.com/dgt30-eng/General/wiki/MQTT).
